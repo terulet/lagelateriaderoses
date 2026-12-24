@@ -381,11 +381,12 @@ for (const [route, relative] of routes) {
       '<span class="stat-num">4.8★</span>',
       '<span class="stat-num">+800</span>',
       '<p class="loc-addr">Carrer Dr. Pi i Sunyer, 6</p>',
-      '<span>10:00 – 01:30</span>',
+      'data-i18n="h_date">',
+      'class="hero-closed"',
     ]) {
       if (count(html, marker) !== 1) fail(`${route}: dato público ausente o duplicado ${marker}`);
     }
-    for (const staleFact of ['4.9★', '+650', '+600 ', 'reviewCount', '10:30 –', '11:00 – 23:00', '11:00 – 00:00', 'Google y TripAdvisor', 'Google i TripAdvisor', 'Google and TripAdvisor', 'Google et TripAdvisor', 'Google en TripAdvisor', 'Google und TripAdvisor']) {
+    for (const staleFact of ['10:00 – 01:30', '4.9★', '+650', '+600 ', 'reviewCount', '10:30 –', '11:00 – 23:00', '11:00 – 00:00', 'Google y TripAdvisor', 'Google i TripAdvisor', 'Google and TripAdvisor', 'Google et TripAdvisor', 'Google en TripAdvisor', 'Google und TripAdvisor']) {
       if (html.includes(staleFact)) fail(`${route}: dato público obsoleto ${staleFact}`);
     }
   } else {

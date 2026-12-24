@@ -53,7 +53,11 @@ recíproco; `x-default` conserva la versión francesa de cada guía.
 
 Confirmado por el propietario: el gelato se elabora cada día en el obrador
 visible desde la tienda; las seis citas visibles son reseñas reales de Google;
-el horario de verano visible es todos los días de 10:00 a 01:30.
+el horario de verano era todos los días de 10:00 a 01:30.
+
+Cierre de temporada (confirmado por el titular el 19-12-2026): reapertura el
+15 de marzo de 2027, horario pendiente de confirmar. Las portadas y las guías
+lo anuncian; al reabrir, sustituir el aviso por el horario confirmado.
 
 El horario no se publica en JSON-LD hasta conocer las fechas exactas de verano
 y el horario de invierno. Sin `validFrom` y `validThrough`, Google lo trataría
