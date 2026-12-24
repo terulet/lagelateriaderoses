@@ -73,8 +73,8 @@ const expectedHreflang = new Map([
 ]);
 const intentContracts = new Map([
   ['/fr/', {
-    title: 'La Gelateria de Roses | Gelato italien au centre-ville',
-    description: 'Découvrez La Gelateria de Roses : gelato italien, sorbets, crêpes et gaufres au centre-ville. Retrouvez notre adresse, nos horaires et les avis Google.',
+    title: 'Glaces artisanales à Roses | La Gelateria de Roses',
+    description: 'Découvrez nos glaces italiennes préparées chaque jour au centre de Roses. Consultez les parfums et l’itinéraire pour le Carrer Dr. Pi i Sunyer, 6.',
     h1: 'La Gelateria de Roses : gelato italien au cœur de la ville',
   }],
   ['/fr/glacier-roses/', {
@@ -88,8 +88,8 @@ const intentContracts = new Map([
     h1: 'Comment choisir le meilleur glacier à Roses ?',
   }],
   ['/nl/', {
-    title: 'La Gelateria de Roses | Dagelijks gemaakte gelato',
-    description: 'Bezoek La Gelateria de Roses in het centrum van Roses. We maken gelato elke dag in de ruimte die zichtbaar is vanuit de winkel.',
+    title: 'Italiaans ijs in hartje Roses | La Gelateria de Roses',
+    description: 'We maken ons ijs iedere dag vers in het centrum van Roses. Bekijk de smaken en de route naar onze ijssalon aan Carrer Dr. Pi i Sunyer, 6.',
     h1: 'La Gelateria de Roses: dagelijks gemaakte gelato in het centrum',
   }],
   ['/nl/ijssalon-roses/', {
@@ -381,11 +381,12 @@ for (const [route, relative] of routes) {
       '<span class="stat-num">4.8★</span>',
       '<span class="stat-num">+800</span>',
       '<p class="loc-addr">Carrer Dr. Pi i Sunyer, 6</p>',
-      '<span>10:00 – 01:30</span>',
+      'data-i18n="h_date">',
+      'class="hero-closed"',
     ]) {
       if (count(html, marker) !== 1) fail(`${route}: dato público ausente o duplicado ${marker}`);
     }
-    for (const staleFact of ['4.9★', '+650', '+600 ', 'reviewCount', '10:30 –', '11:00 – 23:00', '11:00 – 00:00', 'Google y TripAdvisor', 'Google i TripAdvisor', 'Google and TripAdvisor', 'Google et TripAdvisor', 'Google en TripAdvisor', 'Google und TripAdvisor']) {
+    for (const staleFact of ['10:00 – 01:30', '4.9★', '+650', '+600 ', 'reviewCount', '10:30 –', '11:00 – 23:00', '11:00 – 00:00', 'Google y TripAdvisor', 'Google i TripAdvisor', 'Google and TripAdvisor', 'Google et TripAdvisor', 'Google en TripAdvisor', 'Google und TripAdvisor']) {
       if (html.includes(staleFact)) fail(`${route}: dato público obsoleto ${staleFact}`);
     }
   } else {
