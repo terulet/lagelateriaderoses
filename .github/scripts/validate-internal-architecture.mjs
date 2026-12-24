@@ -73,8 +73,8 @@ const expectedHreflang = new Map([
 ]);
 const intentContracts = new Map([
   ['/fr/', {
-    title: 'La Gelateria de Roses | Gelato italien au centre-ville',
-    description: 'Découvrez La Gelateria de Roses : gelato italien, sorbets, crêpes et gaufres au centre-ville. Retrouvez notre adresse, nos horaires et les avis Google.',
+    title: 'Glaces artisanales à Roses | La Gelateria de Roses',
+    description: 'Découvrez nos glaces italiennes préparées chaque jour au centre de Roses. Consultez les parfums et l’itinéraire pour le Carrer Dr. Pi i Sunyer, 6.',
     h1: 'La Gelateria de Roses : gelato italien au cœur de la ville',
   }],
   ['/fr/glacier-roses/', {
@@ -88,8 +88,8 @@ const intentContracts = new Map([
     h1: 'Comment choisir le meilleur glacier à Roses ?',
   }],
   ['/nl/', {
-    title: 'La Gelateria de Roses | Dagelijks gemaakte gelato',
-    description: 'Bezoek La Gelateria de Roses in het centrum van Roses. We maken gelato elke dag in de ruimte die zichtbaar is vanuit de winkel.',
+    title: 'Italiaans ijs in hartje Roses | La Gelateria de Roses',
+    description: 'We maken ons ijs iedere dag vers in het centrum van Roses. Bekijk de smaken en de route naar onze ijssalon aan Carrer Dr. Pi i Sunyer, 6.',
     h1: 'La Gelateria de Roses: dagelijks gemaakte gelato in het centrum',
   }],
   ['/nl/ijssalon-roses/', {
