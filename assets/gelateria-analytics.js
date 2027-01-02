@@ -116,7 +116,7 @@
     } catch { return; }
     choice = value;
     banner.hidden = true;
-    settings.focus();
+    settings.focus({ preventScroll: true });
     if (value === 'accepted') analytics();
     else {
       window['ga-disable-' + id] = true;
